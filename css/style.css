@@ -1,0 +1,23 @@
+.paragraph{
+    background-color: #702036; /*hexadecimal: RGB (intensidade de cada uma das tres cores)*/
+    color: black;
+    padding: 5px;
+}
+
+#titulo_com_ID{
+    color: aqua;
+    background-color: black;
+    padding: 10px;
+}
+
+h1{
+    color: blue;
+}
+
+#titulo{
+    color:red;
+}
+
+.titulo2{
+    color: green;
+}
